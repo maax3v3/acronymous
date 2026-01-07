@@ -64,6 +64,12 @@ go build ./cmd/acronymous
 
 This produces an `acronymous` binary in the current directory.
 
+To install `acronymous` globally into your `GOBIN` (or `GOPATH/bin`) so it is available on your `PATH`:
+
+```bash
+go install github.com/maax3v3/acronymous/cmd/acronymous@latest
+```
+
 ## Usage
 
 Basic usage:
