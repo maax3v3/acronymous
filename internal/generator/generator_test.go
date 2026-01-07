@@ -5,7 +5,7 @@ import (
 	"sort"
 	"testing"
 
-	"github.com/max/acronymous/internal/parser"
+	"github.com/maax3v3/acronymous/internal/parser"
 )
 
 func TestGenerateFromWord(t *testing.T) {

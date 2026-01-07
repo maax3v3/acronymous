@@ -1,7 +1,7 @@
 package generator
 
 import (
-	"github.com/max/acronymous/internal/parser"
+	"github.com/maax3v3/acronymous/internal/parser"
 )
 
 // Generator generates all possible acronyms from an AST

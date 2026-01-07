@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/max/acronymous/internal/filter"
-	"github.com/max/acronymous/internal/generator"
-	"github.com/max/acronymous/internal/parser"
+	"github.com/maax3v3/acronymous/internal/filter"
+	"github.com/maax3v3/acronymous/internal/generator"
+	"github.com/maax3v3/acronymous/internal/parser"
 )
 
 func main() {
